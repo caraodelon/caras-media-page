@@ -10,7 +10,7 @@ background-image: linear-gradient(45deg, antiquewhite, #d74848);
 background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-font-size: 40;
+font-size: 75px;
 word-spacing: 15px;
 text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 text-decoration: none;
@@ -29,7 +29,7 @@ body {
 }
 
 .container img {
-  max-width: 150px;
+  max-width: 250px;
   height: auto;
 }
 
