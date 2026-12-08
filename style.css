@@ -29,7 +29,6 @@ body {
 }
 
 .container img {
-  max-width: 250px;
   height: auto;
 }
 
@@ -65,4 +64,12 @@ button {
 body {
   background-image: url('https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&w=1000&q=80');
   background-size: cover;
+}
+
+.container p {
+  font-size: 1.5rem;
+}
+
+.container img {
+  max-width: 300px;
 }
